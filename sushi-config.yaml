@@ -7,11 +7,11 @@ status: active
 license: CC0-1.0
 copyright: CC0-1.0
 jurisdiction: urn:iso:std:iso:3166#CHE
-date: 2026-06-12
-version: 1.0.0-ballot
+date: 2026-12-15
+version: 1.0.0
 fhirVersion: 4.0.1
 copyrightYear: 2026+
-releaseLabel: ballot # ci-build | draft | qa-preview | ballot | trial-use | release | update | normative+trial-use
+releaseLabel: trial-use # ci-build | draft | qa-preview | ballot | trial-use | release | update | normative+trial-use
 publisher:
   name: HL7 Switzerland
 contact:
@@ -29,7 +29,7 @@ dependencies:
     version: current
   ch.fhir.ig.ch-term:
     uri: http://fhir.ch/ig/ch-term/ImplementationGuide/ch.fhir.ig.ch-term
-    version: 3.4.x
+    version: current
   ch.fhir.ig.ch-ips:
     uri: http://fhir.ch/ig/ch-ips/ImplementationGuide/ch.fhir.ig.ch-ips
     version: current
