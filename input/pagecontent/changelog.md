@@ -1,6 +1,6 @@
 All significant changes to this FHIR implementation guide will be documented on this page.
 
-### STU 1 (unreleased)
+### STU 1 (2026-12-15)
 
 #### Open Issues
 During the ballot, the following comment came in, which will be taken into account in the further development of CH EMR:
