@@ -65,6 +65,9 @@ Description: "Complete Emergency Record Bundle"
 * entry[+].fullUrl = "http://fhir.ch/ig/emr/DocumentReference/EX-AdvanceDirective"
 * entry[=].resource = EX-AdvanceDirective
 
+* entry[+].fullUrl = "http://fhir.ch/ig/emr/Consent/EX-Consent-Resuscitation"
+* entry[=].resource = EX-Consent-Resuscitation
+
 // Document references
 * entry[+].fullUrl = "http://fhir.ch/ig/emr/DocumentReference/EX-DocumentReferences"
 * entry[=].resource = EX-DocumentReferences

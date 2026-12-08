@@ -56,6 +56,10 @@ Description: "Swiss Emergency Record based on International Patient Summary"
 * section[sectionAdvanceDirectives].entry contains advanceDirective 0..*
 * section[sectionAdvanceDirectives].entry[advanceDirective] only Reference(ChEmrDocumentReferenceAdvanceDirective)
 * section[sectionAdvanceDirectives].entry[advanceDirective] ^type.aggregation = #bundled
+// Consent (inherited IPS slice): allowed as a structured representation of an advance directive, in addition to the Flag.
+* section[sectionAdvanceDirectives].entry[advanceDirectivesConsent] ^type.aggregation = #bundled
+* section[sectionAdvanceDirectives].entry[advanceDirectivesConsent] ^short = "Advance directive as Consent (optional, in addition to the resuscitation Flag)"
+* section[sectionAdvanceDirectives].entry[advanceDirectivesConsent] ^comment = "A Creator MAY include a Consent for an advance directive, e.g. the resuscitation decision of a Patientenverfügung or ärztliche Notfallanordnung (scope = adr, nested rule provision.provision with code = SNOMED CT 89666000 Cardiopulmonary resuscitation and type = permit | deny). The Consent does not replace the CH Emergency Record Flag Resuscitation Decision in the Alerts section: if the resuscitation decision is known, the Flag SHALL be present, and it SHOULD reference the Consent. Consumers SHALL be able to rely on the Flag alone and MAY process the Consent."
 
 // Alerts (IPS Alerts section, LOINC 104605-1): risks to healthcare personnel and resuscitation decision
 // (The IPS Advance Directives section is open-sliced, but its entries are typed Reference(Consent | DocumentReference), so a Flag cannot be placed there; the resuscitation decision is carried here.)

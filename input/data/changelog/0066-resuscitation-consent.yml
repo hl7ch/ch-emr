@@ -1,0 +1,3 @@
+type: changed
+issue: 66
+text: "A Consent MAY be included in the Advance Directives section in addition to the resuscitation Flag (e.g. a nested provision with code 89666000 Cardiopulmonary resuscitation and type permit | deny); the Flag remains the at-a-glance alert that Creators and Consumers must support, and the advance directive reference extension may point to the Consent"
