@@ -1,0 +1,3 @@
+type: changed
+issue: 66
+text: "The resuscitation Flag is renamed from CH Emergency Record Flag Resuscitation Status (ch-emr-flag-resuscitation-status) to CH Emergency Record Flag Resuscitation Decision (ch-emr-flag-resuscitation-decision), and the Alerts section slice from resuscitationStatus to resuscitationDecision, in line with the SAMS term \"Decisions on cardiopulmonary resuscitation\" (Reanimationsentscheidungen)"

@@ -72,7 +72,7 @@ Description: "Elektronischer Notfallpass für Muster Max — Anwendungsfall 1."
 * section[sectionAdvanceDirectives].entry[advanceDirective][0] = Reference(UC1-DocumentReference-Notanordnung)
 * section[sectionAdvanceDirectives].entry[advanceDirective][+] = Reference(UC1-DocumentReference-Patientenverfuegung)
 
-// Alerts: resuscitation status, no risks to healthcare personnel known
+// Alerts: resuscitation decision, no risks to healthcare personnel known
 * section[sectionAlerts].title = "Warnhinweise"
 * section[sectionAlerts].code = $loinc#104605-1
 * section[sectionAlerts].text.status = #generated

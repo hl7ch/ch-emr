@@ -67,10 +67,11 @@ Description: "General composition for the Emergency Record"
 * section[sectionAdvanceDirectives].title = "Patientenverfügung und Ärztliche Notfallanordnungen"
 * section[sectionAdvanceDirectives].code = $loinc#42348-3
 * section[sectionAdvanceDirectives].text.status = #generated
-* section[sectionAdvanceDirectives].text.div = "<div xmlns='http://www.w3.org/1999/xhtml'><p>Patientenverfügung:</p><ul><li>Patientenverfügung im Schlafzimmer</li></ul></div>"
+* section[sectionAdvanceDirectives].text.div = "<div xmlns='http://www.w3.org/1999/xhtml'><p>Patientenverfügung:</p><ul><li>Patientenverfügung im Schlafzimmer</li><li>Reanimation: ja (gemäss Patientenverfügung)</li></ul></div>"
 * section[sectionAdvanceDirectives].entry[advanceDirective][0] = Reference(EX-AdvanceDirective)
+* section[sectionAdvanceDirectives].entry[advanceDirectivesConsent][0] = Reference(EX-Consent-Resuscitation)
 
-// Alerts section: resuscitation status and risk to healthcare personnel
+// Alerts section: resuscitation decision and risk to healthcare personnel
 * section[sectionAlerts].title = "Warnhinweise"
 * section[sectionAlerts].code = $loinc#104605-1
 * section[sectionAlerts].text.status = #generated
