@@ -1,8 +1,8 @@
 Instance: EX-Resuscitation
-InstanceOf: ChEmrFlagResuscitationStatus
+InstanceOf: ChEmrFlagResuscitationDecision
 Usage: #example
 Title: "EX-Resuscitation"
-Description: "General example of a resuscitation status flag (for CPR), based on the advance directive"
+Description: "General example of a resuscitation decision flag (for CPR), based on the advance directive"
 
 * extension[advanceDirective][0].valueReference = Reference(EX-AdvanceDirective)
 * status = #active

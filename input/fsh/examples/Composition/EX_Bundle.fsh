@@ -34,7 +34,7 @@ Description: "Complete Emergency Record Bundle"
 * entry[+].fullUrl = "http://fhir.ch/ig/emr/PractitionerRole/EX-PractitionerRole"
 * entry[=].resource = EX-PractitionerRole
 
-// Resuscitation status
+// Resuscitation decision
 * entry[+].fullUrl = "http://fhir.ch/ig/emr/Flag/EX-Resuscitation"
 * entry[=].resource = EX-Resuscitation
 

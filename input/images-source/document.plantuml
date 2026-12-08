@@ -32,7 +32,7 @@ rectangle "**Bundle: eNotfallpass Document**" as Bundle #orange/yellow {
     rectangle "[[http://fhir.ch/ig/ch-ips/StructureDefinition-ch-ips-patient.html Entry: Patient]]" as E1 #salmon
     rectangle "[[StructureDefinition-ch-emr-relatedperson.html Entry: RelatedPerson]]" as E2 #salmon
     rectangle "[[http://fhir.ch/ig/ch-ips/StructureDefinition-ch-ips-practitioner.html Entry: Practitioner]]" as E3 #salmon
-    rectangle "[[StructureDefinition-ch-emr-flag-resuscitation-status.html Entry: Flag (Resuscitation Status)]]" as E4 #salmon
+    rectangle "[[StructureDefinition-ch-emr-flag-resuscitation-decision.html Entry: Flag (Resuscitation Decision)]]" as E4 #salmon
     rectangle "[[StructureDefinition-ch-emr-medicationstatement.html Entry: MedicationStatement]]" as E5 #salmon
     rectangle "[[http://fhir.ch/ig/ch-ips/StructureDefinition-ch-ips-immunization.html Entry: Immunization]]" as E6 #salmon
     rectangle "[[http://fhir.ch/ig/ch-ips/StructureDefinition-ch-ips-allergyintolerance.html Entry: AllergyIntolerance]]" as E7 #salmon

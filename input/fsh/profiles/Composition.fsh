@@ -57,14 +57,14 @@ Description: "Swiss Emergency Record based on International Patient Summary"
 * section[sectionAdvanceDirectives].entry[advanceDirective] only Reference(ChEmrDocumentReferenceAdvanceDirective)
 * section[sectionAdvanceDirectives].entry[advanceDirective] ^type.aggregation = #bundled
 
-// Alerts (IPS Alerts section, LOINC 104605-1): risks to healthcare personnel and resuscitation status
-// (IPS allows only Consent | DocumentReference in the Advance Directives section, so the resuscitation status is carried here.)
+// Alerts (IPS Alerts section, LOINC 104605-1): risks to healthcare personnel and resuscitation decision
+// (IPS allows only Consent | DocumentReference in the Advance Directives section, so the resuscitation decision is carried here.)
 // Both Flags derive from the IPS alert Flag, so they are carried in the inherited alertsFlag slice.
 * section[sectionAlerts].code = $loinc#104605-1
-* section[sectionAlerts].entry[alertsFlag] only Reference(ChEmrFlagRiskToHealthcarePersonnel or ChEmrFlagResuscitationStatus)
+* section[sectionAlerts].entry[alertsFlag] only Reference(ChEmrFlagRiskToHealthcarePersonnel or ChEmrFlagResuscitationDecision)
 * section[sectionAlerts].entry[alertsFlag] MS
 * section[sectionAlerts].entry[alertsFlag] ^type.aggregation = #bundled
-* section[sectionAlerts].entry[alertsFlag] ^comment = "Risks to healthcare personnel and the resuscitation status are carried in the re-slices riskToHealthcarePersonnel and resuscitationStatus. The two Flag profiles are distinguished by their fixed Flag.category (safety vs. advance-directive)."
+* section[sectionAlerts].entry[alertsFlag] ^comment = "Risks to healthcare personnel and the resuscitation decision are carried in the re-slices riskToHealthcarePersonnel and resuscitationDecision. The two Flag profiles are distinguished by their fixed Flag.category (safety vs. advance-directive)."
 * section[sectionAlerts].entry[alertsFlag] ^extension[$obligation][+].extension[code].valueCode = #SHALL:populate-if-known
 * section[sectionAlerts].entry[alertsFlag] ^extension[$obligation][=].extension[actor].valueCanonical = $IpsActorCreator
 * section[sectionAlerts].entry[alertsFlag] ^extension[$obligation][+].extension[code].valueCode = #SHALL:handle
@@ -75,15 +75,15 @@ Description: "Swiss Emergency Record based on International Patient Summary"
 // Re-slice alertsFlag by profile; Flag.category (safety | advance-directive) makes the two profiles mutually exclusive.
 * section[sectionAlerts].entry[alertsFlag] contains
     riskToHealthcarePersonnel 0..* MS and
-    resuscitationStatus 0..* MS
+    resuscitationDecision 0..* MS
 * section[sectionAlerts].entry[alertsFlag][riskToHealthcarePersonnel] only Reference(ChEmrFlagRiskToHealthcarePersonnel)
 * section[sectionAlerts].entry[alertsFlag][riskToHealthcarePersonnel] ^type.aggregation = #bundled
 * section[sectionAlerts].entry[alertsFlag][riskToHealthcarePersonnel] ^short = "Risk to healthcare personnel (Flag.category = safety)"
 * section[sectionAlerts].entry[alertsFlag][riskToHealthcarePersonnel] ^comment = "Risks to healthcare personnel are recorded as CH Emergency Record Risk to Healthcare Personnel (http://fhir.ch/ig/ch-emr/StructureDefinition/ch-emr-flag-risk-to-healthcare-personnel)."
-* section[sectionAlerts].entry[alertsFlag][resuscitationStatus] only Reference(ChEmrFlagResuscitationStatus)
-* section[sectionAlerts].entry[alertsFlag][resuscitationStatus] ^type.aggregation = #bundled
-* section[sectionAlerts].entry[alertsFlag][resuscitationStatus] ^short = "Resuscitation status (Flag.category = advance-directive)"
-* section[sectionAlerts].entry[alertsFlag][resuscitationStatus] ^comment = "The resuscitation status is recorded as a CH Emergency Record Flag Resuscitation Status (http://fhir.ch/ig/ch-emr/StructureDefinition/ch-emr-flag-resuscitation-status), which points to the advance directive(s) it is based on. Earlier, no longer valid statuses may be included with Flag.status = inactive."
+* section[sectionAlerts].entry[alertsFlag][resuscitationDecision] only Reference(ChEmrFlagResuscitationDecision)
+* section[sectionAlerts].entry[alertsFlag][resuscitationDecision] ^type.aggregation = #bundled
+* section[sectionAlerts].entry[alertsFlag][resuscitationDecision] ^short = "Resuscitation decision (Flag.category = advance-directive)"
+* section[sectionAlerts].entry[alertsFlag][resuscitationDecision] ^comment = "The resuscitation decision is recorded as a CH Emergency Record Flag Resuscitation Decision (http://fhir.ch/ig/ch-emr/StructureDefinition/ch-emr-flag-resuscitation-decision), which points to the advance directive(s) it is based on. Earlier, no longer valid decisions may be included with Flag.status = inactive."
 
 //OtherDocuments
 * section[sectionOtherDocuments].code = $loinc#55108-5
