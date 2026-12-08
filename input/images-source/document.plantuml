@@ -43,6 +43,8 @@ rectangle "**Bundle: eNotfallpass Document**" as Bundle #orange/yellow {
     rectangle "[[StructureDefinition-ch-emr-deviceusestatement.html Entry: DeviceUseStatement]]" as E12 #salmon
     rectangle "[[http://hl7.org/fhir/uv/ips/StructureDefinition-Observation-pregnancy-status-uv-ips.html Entry: Observation (PregnancyStatus)]]" as E13 #salmon
     rectangle "[[http://fhir.ch/ig/ch-ips/StructureDefinition-ch-ips-condition.html Entry: Condition (Disability)]]" as E14 #salmon
+    rectangle "[[StructureDefinition-ch-emr-documentreference-emergency-medical-order.html Entry: DocumentReference (Emergency Medical Order)]]" as E15 #salmon
+    rectangle "Entry: Consent (Advance Directive, optional)" as E16 #salmon
   }
 }
 
@@ -51,12 +53,16 @@ SecContact ..> E2
 SecCare ..> E3
 SecAlert ..> E4
 E4 ..> E10 : advanceDirective
+E4 ..> E15 : advanceDirective
+E4 ..> E16 : advanceDirective
 SecMed ..> E5
 SecImm ..> E6
 SecAllergy ..> E7
 SecRisk ..> E8
 SecDiag ..> E9
 SecAD ..> E10
+SecAD ..> E15
+SecAD ..> E16
 SecOther ..> E11
 SecImpl ..> E12
 SecPreg ..> E13

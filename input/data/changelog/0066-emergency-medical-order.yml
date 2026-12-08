@@ -1,0 +1,3 @@
+type: added
+issue: 66
+text: "New profile CH Emergency Record Emergency Medical Order DocumentReference (ch-emr-documentreference-emergency-medical-order) for the ärztliche Notfallanordnung: type fixed to LOINC 93037-0 and the accountable physician (Practitioner or PractitionerRole) required as author"

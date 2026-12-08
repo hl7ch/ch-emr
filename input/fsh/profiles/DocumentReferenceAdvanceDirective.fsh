@@ -2,7 +2,7 @@ Profile: ChEmrDocumentReferenceAdvanceDirective
 Parent: $ChCoreDocumentReference
 Id: ch-emr-documentreference-advance-directive
 Title: "CH Emergency Record Advance Directive DocumentReference"
-Description: "Reference to advance directives and emergency medical orders."
+Description: "Reference to advance directives and emergency medical orders. An ärztliche Notfallanordnung (emergency medical order) conforms to the more specific CH Emergency Record Emergency Medical Order DocumentReference."
 
 * type 1..1 MS
 * type from ch-emr-advance-directive-type-vs (extensible)

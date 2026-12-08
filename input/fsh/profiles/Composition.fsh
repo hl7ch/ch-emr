@@ -56,6 +56,7 @@ Description: "Swiss Emergency Record based on International Patient Summary"
 * section[sectionAdvanceDirectives].entry contains advanceDirective 0..*
 * section[sectionAdvanceDirectives].entry[advanceDirective] only Reference(ChEmrDocumentReferenceAdvanceDirective)
 * section[sectionAdvanceDirectives].entry[advanceDirective] ^type.aggregation = #bundled
+* section[sectionAdvanceDirectives].entry[advanceDirective] ^comment = "Advance directive documents such as a Patientenverfügung. An ärztliche Notfallanordnung (type = LOINC 93037-0) SHALL conform to CH Emergency Record Emergency Medical Order DocumentReference (http://fhir.ch/ig/ch-emr/StructureDefinition/ch-emr-documentreference-emergency-medical-order), which requires the accountable physician as author. It is carried in this slice, since it is a specialisation of the advance directive DocumentReference."
 // Consent (inherited IPS slice): allowed as a structured representation of an advance directive, in addition to the Flag.
 * section[sectionAdvanceDirectives].entry[advanceDirectivesConsent] ^type.aggregation = #bundled
 * section[sectionAdvanceDirectives].entry[advanceDirectivesConsent] ^short = "Advance directive as Consent (optional, in addition to the resuscitation Flag)"
