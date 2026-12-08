@@ -7,7 +7,7 @@ Description: "Flag profile for the patient's resuscitation decision (Reanimation
 * extension contains ChEmrAdvanceDirectiveReference named advanceDirective 0..*
 * extension[advanceDirective] MS
 * extension[advanceDirective] ^short = "Advance directive(s) (DocumentReference or Consent) this resuscitation decision is based on"
-* extension[advanceDirective] ^comment = "If the decision is documented in an ärztliche Notfallanordnung, the Flag SHOULD reference its DocumentReference (CH Emergency Record Emergency Medical Order DocumentReference)."
+* extension[advanceDirective] ^comment = "If the decision is documented in an ärztliche Notfallanordnung, the Flag SHOULD reference its DocumentReference (type = LOINC 93037-0)."
 * extension[advanceDirective] ^extension[$obligation][+].extension[code].valueCode = #SHALL:populate-if-known
 * extension[advanceDirective] ^extension[$obligation][=].extension[actor].valueCanonical = $IpsActorCreator
 * extension[advanceDirective] ^extension[$obligation][+].extension[code].valueCode = #SHALL:handle

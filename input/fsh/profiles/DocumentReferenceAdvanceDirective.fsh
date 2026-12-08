@@ -2,7 +2,7 @@ Profile: ChEmrDocumentReferenceAdvanceDirective
 Parent: $ChCoreDocumentReference
 Id: ch-emr-documentreference-advance-directive
 Title: "CH Emergency Record Advance Directive DocumentReference"
-Description: "Reference to advance directives and emergency medical orders. An ärztliche Notfallanordnung (emergency medical order) conforms to the more specific CH Emergency Record Emergency Medical Order DocumentReference."
+Description: "Reference to advance directives and emergency medical orders. A Patientenverfügung records the patient's will (type e.g. LOINC 75320-2 Advance directive). An ärztliche Notfallanordnung (ÄNO, emergency medical order) records the decisions for an emergency, such as the resuscitation decision, that the accountable physician has taken together with the patient or their representative; it is recorded with type LOINC 93037-0 (Portable medical order form) and with the accountable physician (Practitioner or PractitionerRole) as author."
 
 * type 1..1 MS
 * type from ch-emr-advance-directive-type-vs (extensible)

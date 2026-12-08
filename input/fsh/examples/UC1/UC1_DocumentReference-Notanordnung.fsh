@@ -1,5 +1,5 @@
 Instance: UC1-DocumentReference-Notanordnung
-InstanceOf: ChEmrDocumentReferenceEmergencyMedicalOrder
+InstanceOf: ChEmrDocumentReferenceAdvanceDirective
 Usage: #example
 Title: "UC1-DocumentReference-Notanordnung"
 Description: "Ärztliche Notanordnung von Muster Max (2024, im EPD hinterlegt)."
