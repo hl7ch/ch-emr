@@ -58,7 +58,7 @@ Description: "Swiss Emergency Record based on International Patient Summary"
 * section[sectionAdvanceDirectives].entry[advanceDirective] ^type.aggregation = #bundled
 
 // Alerts (IPS Alerts section, LOINC 104605-1): risks to healthcare personnel and resuscitation decision
-// (IPS allows only Consent | DocumentReference in the Advance Directives section, so the resuscitation decision is carried here.)
+// (The IPS Advance Directives section is open-sliced, but its entries are typed Reference(Consent | DocumentReference), so a Flag cannot be placed there; the resuscitation decision is carried here.)
 // Both Flags derive from the IPS alert Flag, so they are carried in the inherited alertsFlag slice.
 * section[sectionAlerts].code = $loinc#104605-1
 * section[sectionAlerts].entry[alertsFlag] only Reference(ChEmrFlagRiskToHealthcarePersonnel or ChEmrFlagResuscitationDecision)
