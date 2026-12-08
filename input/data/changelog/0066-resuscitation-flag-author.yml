@@ -1,0 +1,3 @@
+type: changed
+issue: 66
+text: "CH Emergency Record Flag Resuscitation Decision: author is required (1..1) and restricted to Practitioner or PractitionerRole, the physician accountable for the decision; Organization and Patient are no longer allowed as author"

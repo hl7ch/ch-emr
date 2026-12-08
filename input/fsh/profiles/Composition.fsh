@@ -88,7 +88,7 @@ Description: "Swiss Emergency Record based on International Patient Summary"
 * section[sectionAlerts].entry[alertsFlag][resuscitationDecision] only Reference(ChEmrFlagResuscitationDecision)
 * section[sectionAlerts].entry[alertsFlag][resuscitationDecision] ^type.aggregation = #bundled
 * section[sectionAlerts].entry[alertsFlag][resuscitationDecision] ^short = "Resuscitation decision (Flag.category = advance-directive)"
-* section[sectionAlerts].entry[alertsFlag][resuscitationDecision] ^comment = "The resuscitation decision is recorded as a CH Emergency Record Flag Resuscitation Decision (http://fhir.ch/ig/ch-emr/StructureDefinition/ch-emr-flag-resuscitation-decision), which points to the advance directive(s) it is based on. Earlier, no longer valid decisions may be included with Flag.status = inactive."
+* section[sectionAlerts].entry[alertsFlag][resuscitationDecision] ^comment = "The resuscitation decision is recorded as a CH Emergency Record Flag Resuscitation Decision (http://fhir.ch/ig/ch-emr/StructureDefinition/ch-emr-flag-resuscitation-decision), which is authored by the accountable physician and points to the advance directive(s) it is based on, in particular the ärztliche Notfallanordnung if one exists. Earlier, no longer valid decisions may be included with Flag.status = inactive."
 
 //OtherDocuments
 * section[sectionOtherDocuments].code = $loinc#55108-5
