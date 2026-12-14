@@ -1,0 +1,3 @@
+type: changed
+issue: 66
+text: "The advance directive DocumentReference describes how to record an ärztliche Notfallanordnung: type LOINC 93037-0 (Portable medical order form) and the accountable physician as author"

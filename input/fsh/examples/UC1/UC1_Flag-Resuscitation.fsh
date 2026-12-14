@@ -1,8 +1,8 @@
 Instance: UC1-Flag-Resuscitation
-InstanceOf: ChEmrFlagResuscitationStatus
+InstanceOf: ChEmrFlagResuscitationDecision
 Usage: #example
-Title: "UC1 Flag Resuscitation Status"
-Description: "Resuscitation status of Max Muster, based on the ärztliche Notanordnung 2024 and the Patientenverfügung 2022"
+Title: "UC1 Flag Resuscitation Decision"
+Description: "Resuscitation decision of Max Muster, based on the ärztliche Notanordnung 2024 and the Patientenverfügung 2022"
 
 * extension[advanceDirective][0].valueReference = Reference(UC1-DocumentReference-Notanordnung)
 * extension[advanceDirective][+].valueReference = Reference(UC1-DocumentReference-Patientenverfuegung)

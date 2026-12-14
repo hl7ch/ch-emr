@@ -30,7 +30,7 @@ Both CH EMR and CH IPS depend on [CH Core](https://fhir.ch/ig/ch-core/index.html
 
 For the medication content, CH EMR additionally depends on [CH EMED](https://fhir.ch/ig/ch-emed/index.html), the Swiss eMedikation specification. CH EMR's Medication Statement reuses the CH EMED dosage profiles (`ch-emed-dosage` and `ch-emed-dosage-split`) so that dosing schedules in the Emergency Record follow the same structure as the rest of the Swiss eMedikation ecosystem.
 
-Where CH IPS profiles were available and applicable, CH EMR profiles inherit from them (e.g. Patient, Medication, AllergyIntolerance, Condition, Immunization). For emergency-specific content not covered by IPS, such as resuscitation status, emergency contacts, risks to healthcare personnel and disabilities, CH EMR defines its own profiles based on CH Core or FHIR base resources.
+Where CH IPS profiles were available and applicable, CH EMR profiles inherit from them (e.g. Patient, Medication, AllergyIntolerance, Condition, Immunization). For emergency-specific content not covered by IPS, such as the resuscitation decision, emergency contacts, risks to healthcare personnel and disabilities, CH EMR defines its own profiles based on CH Core or FHIR base resources.
 
 ### Must Support and Obligations
 
@@ -61,7 +61,7 @@ The emergency report is designed to give medical professionals quick and structu
 * **Current medication**: Information and dosage of medications 
 * **Vaccinations**: Current vaccinations
 * **Allergies and intolerances**: Known allergic reactions and intolerances
-* **Alerts**: Resuscitation status and risks to healthcare personnel emanating from the patient (e.g. communicable disease), carried in the IPS Alerts section
+* **Alerts**: Resuscitation decision and risks to healthcare personnel emanating from the patient (e.g. communicable disease), carried in the IPS Alerts section
 * **Problem list**: Diagnoses and problems
 * **Advance directive**: Information on advance directives or medical directives.
 * **Other documents**: Other documents like organ donor cards
@@ -87,7 +87,7 @@ The Implementation Guide defines the following main profiles:
 | [CH Emergency Record Device Use Statement](StructureDefinition-ch-emr-deviceusestatement.html) | Use of an implanted device in the Emergency Record. | [IPS DeviceUseStatement](http://hl7.org/fhir/uv/ips/StructureDefinition-DeviceUseStatement-uv-ips.html) |
 | [CH Emergency Record Device](StructureDefinition-ch-emr-device.html) | Device profile for implants in the Emergency Record. | [IPS Device](http://hl7.org/fhir/uv/ips/StructureDefinition-Device-uv-ips.html) |
 | [CH Emergency Record RelatedPerson](StructureDefinition-ch-emr-relatedperson.html) | RelatedPerson profile for emergency contacts and family members in the Emergency Record. | [CH Core RelatedPerson](http://fhir.ch/ig/ch-core/StructureDefinition-ch-core-relatedperson.html) |
-| [CH Emergency Record Flag Resuscitation Status](StructureDefinition-ch-emr-flag-resuscitation-status.html) | Flag profile for documenting the patient's resuscitation (code) status, referencing the underlying advance directive(s). | [IPS Flag (alert)](http://hl7.org/fhir/uv/ips/StructureDefinition-Flag-alert-uv-ips.html) |
+| [CH Emergency Record Flag Resuscitation Decision](StructureDefinition-ch-emr-flag-resuscitation-decision.html) | Flag profile for the patient's resuscitation decision (Reanimationsentscheid, REA-Status), referencing the underlying advance directive(s). | [IPS Flag (alert)](http://hl7.org/fhir/uv/ips/StructureDefinition-Flag-alert-uv-ips.html) |
 | [CH Emergency Record Advance Directive DocumentReference](StructureDefinition-ch-emr-documentreference-advance-directive.html) | Reference to advance directives and emergency medical orders. | [CH Core DocumentReference](http://fhir.ch/ig/ch-core/StructureDefinition-ch-core-documentreference.html) |
 | [CH Emergency Record Risk to Healthcare Personnel](StructureDefinition-ch-emr-flag-risk-to-healthcare-personnel.html) | Risk to healthcare personnel emanating from the patient (e.g. communicable disease). | [IPS Flag (alert)](http://hl7.org/fhir/uv/ips/StructureDefinition-Flag-alert-uv-ips.html) |
 | [CH Emergency Record DocumentReference](StructureDefinition-ch-emr-documentreference.html) | DocumentReference profile for information on documents in the Emergency Record. | [CH Core DocumentReference](http://fhir.ch/ig/ch-core/StructureDefinition-ch-core-documentreference.html) |

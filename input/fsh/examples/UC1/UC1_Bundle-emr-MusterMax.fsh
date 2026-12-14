@@ -54,7 +54,7 @@ Description: "Vollständiger eNotfallpass für Muster Max (Anwendungsfall 1)."
 * entry[+].fullUrl = "http://fhir.ch/ig/emr/DeviceUseStatement/UC1-DeviceUseStatement-Pacemaker"
 * entry[=].resource = UC1-DeviceUseStatement-Pacemaker
 
-// Resuscitation status
+// Resuscitation decision
 * entry[+].fullUrl = "http://fhir.ch/ig/emr/Flag/UC1-Flag-Resuscitation"
 * entry[=].resource = UC1-Flag-Resuscitation
 
