@@ -1,6 +1,5 @@
 {
   "package-id": "ch.fhir.ig.ch-emr",
-  "ci-build": "https://build.fhir.org/ig/hl7ch/ch-emr",
   "version": "1.0.0",
   "path": "http://fhir.ch/ig/ch-emr/1.0.0",
   "mode": "milestone",
