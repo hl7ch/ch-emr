@@ -7,9 +7,6 @@ This implementation guide is based on the concept for the exchange format of the
 
 <div markdown="1" class="stu-note">
 
-This implementation guide is under STU ballot by [HL7 Switzerland](https://www.hl7.ch/de/) from August 4th, 2026 until end of 2026.   
-Please add your feedback via the ‘Propose a change’-link in the footer on the page where you have comments.
-
 [Changelog](changelog.html) with significant changes, open and closed issues.
 
 </div>
