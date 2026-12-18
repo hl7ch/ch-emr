@@ -7,7 +7,7 @@ status: active
 license: CC0-1.0
 copyright: CC0-1.0
 jurisdiction: urn:iso:std:iso:3166#CHE
-date: 2026-12-15
+date: 2026-12-18
 version: 1.0.0
 fhirVersion: 4.0.1
 copyrightYear: 2026+
@@ -26,19 +26,19 @@ dependencies:
     version: 7.5.0
   ch.fhir.ig.ch-core:
     uri: http://fhir.ch/ig/ch-core/ImplementationGuide/ch.fhir.ig.ch-core
-    version: current
+    version: 7.0.0
   ch.fhir.ig.ch-term:
     uri: http://fhir.ch/ig/ch-term/ImplementationGuide/ch.fhir.ig.ch-term
-    version: current
+    version: 3.5.x
   ch.fhir.ig.ch-ips:
     uri: http://fhir.ch/ig/ch-ips/ImplementationGuide/ch.fhir.ig.ch-ips
-    version: current
+    version: 2.0.1
   ch.fhir.ig.ch-emed:
     uri: http://fhir.ch/ig/ch-emed/ImplementationGuide/ch.fhir.ig.ch-emed
-    version: current
+    version: 6.0.1
   hl7.fhir.uv.extensions.r4:
     uri: http://hl7.org/fhir/extensions/ImplementationGuide/hl7.fhir.uv.extensions
-    version: 5.4.0
+    version: 5.4.1
   hl7.fhir.uv.ips:
     uri: http://hl7.org/fhir/uv/ips/ImplementationGuide/hl7.fhir.uv.ips
     version: 2.0.1
